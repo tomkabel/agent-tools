@@ -37,6 +37,50 @@
         "prompting",
         "planning"
       ]
+    },
+    {
+      "name": "abel-select",
+      "description": "Show generated options on a localhost page; pick winners or ask to regenerate, and the choice flows back to the agent.",
+      "source": {
+        "source": "github",
+        "repo": "tomkabel/claude-select"
+      },
+      "category": "productivity",
+      "tags": [
+        "selection",
+        "ui",
+        "human-in-the-loop"
+      ]
+    },
+    {
+      "name": "agent-delegate",
+      "description": "Hand a bounded coding, review or research task to Claude Code, Codex, Hermes or Kimi Code as a headless subagent.",
+      "source": {
+        "source": "github",
+        "repo": "tomkabel/claude-delegate"
+      },
+      "category": "development",
+      "tags": [
+        "delegation",
+        "subagent",
+        "codex",
+        "hermes",
+        "kimi"
+      ]
+    },
+    {
+      "name": "google-ai-search",
+      "description": "MCP server for Google AI Mode: cited web research. Builds itself on first start; needs Node 18+.",
+      "source": {
+        "source": "github",
+        "repo": "tomkabel/google-ai-mode-mcp"
+      },
+      "category": "research",
+      "tags": [
+        "mcp",
+        "web-research",
+        "google-ai-mode"
+      ]
     }
   ]
 }
