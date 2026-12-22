@@ -1,0 +1,42 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-tools",
+  "owner": {
+    "name": "Tom Kristian Abel",
+    "url": "https://github.com/tomkabel"
+  },
+  "metadata": {
+    "description": "One install point for tomkabel's agent skills. Each plugin lives in, and is released from, its own repository."
+  },
+  "plugins": [
+    {
+      "name": "tiltrank",
+      "description": "Rank feasible options with a transparent multi-criteria score and ask for the final choice.",
+      "source": {
+        "source": "git-subdir",
+        "url": "tomkabel/tiltrank",
+        "path": "skills"
+      },
+      "category": "productivity",
+      "tags": [
+        "decision-making",
+        "ranking",
+        "human-in-the-loop"
+      ]
+    },
+    {
+      "name": "be-ambitious",
+      "description": "Reframe a task or prompt with Felix Rieseberg's altitude, depth and range, and check the result against evidence.",
+      "source": {
+        "source": "git-subdir",
+        "url": "tomkabel/be-ambitious",
+        "path": "skills"
+      },
+      "category": "productivity",
+      "tags": [
+        "prompting",
+        "planning"
+      ]
+    }
+  ]
+}
